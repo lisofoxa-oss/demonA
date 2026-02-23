@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>В какое время суток твой вайб 😈🌙☀️</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: linear-gradient(135deg, #0f001a, #1a0033);
+      color: #f0e6ff;
+      margin: 0;
+      padding: 20px;
+      min-height: 100vh;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.8rem;
+      margin: 20px 0 40px;
+      text-shadow: 0 0 20px #c084fc;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    .question {
+      background: rgba(30, 10, 60, 0.6);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 24px;
+      border: 1px solid #6b21a8;
+      backdrop-filter: blur(4px);
+    }
+    .question h3 {
+      margin: 0 0 16px;
+      color: #d8b4fe;
+      font-size: 1.4rem;
+    }
+    label {
+      display: block;
+      margin: 12px 0;
+      padding: 12px 16px;
+      background: rgba(50, 20, 90, 0.4);
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    label:hover {
+      background: rgba(100, 50, 160, 0.6);
+      transform: translateX(6px);
+    }
+    input[type="radio"] {
+      margin-right: 12px;
+    }
+    button {
+      display: block;
+      margin: 40px auto;
+      padding: 16px 60px;
+      font-size: 1.5rem;
+      background: linear-gradient(45deg, #a855f7, #d946ef);
+      color: white;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      box-shadow: 0 10px 30px rgba(168, 85, 247, 0.5);
+      transition: all 0.3s;
+    }
+    button:hover {
+      transform: scale(1.08);
+      box-shadow: 0 15px 40px rgba(168, 85, 247, 0.7);
+    }
+    #result {
+      display: none;
+      text-align: center;
+      font-size: 2.2rem;
+      margin-top: 50px;
+      padding: 30px;
+      background: rgba(20, 5, 50, 0.7);
+      border-radius: 20px;
+      border: 2px dashed #c084fc;
+    }
+    .emoji-big {
+      font-size: 5rem;
+      margin: 20px 0;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>В какое время суток твой вайб? 🌚🌝</h1>
+
+  <form id="quiz">
+
+    <div class="question">
+      <h3>1. Ты просыпаешься в 11:40 и первое, что делаешь...</h3>
+      <label><input type="radio" name="q1" value="1"> проверяешь, не писал ли кто ночью</label>
+      <label><input type="radio" name="q1" value="2"> идёшь варить кофе и включать музыку</label>
+      <label><input type="radio" name="q1" value="3"> орёшь в подушку «ещё пять минуточек»</label>
+      <label><input type="radio" name="q1" value="4"> сразу в душ и на улицу бежать</label>
+    </div>
+
+    <div class="question">
+      <h3>2. Самое продуктивное время для тебя — это...</h3>
+      <label><input type="radio" name="q2" value="4"> 8:00–12:00</label>
+      <label><input type="radio" name="q2" value="2"> 14:00–18:00</label>
+      <label><input type="radio" name="q2" value="3"> 22:00–02:00</label>
+      <label><input type="radio" name="q2" value="1"> когда все уже спят</label>
+    </div>
+
+    <div class="question">
+      <h3>3. Как ты относишься к будильнику на 7 утра?</h3>
+      <label><input type="radio" name="q3" value="4"> это нормально, я встаю</label>
+      <label><input type="radio" name="q3" value="2"> ненавижу, но терплю</label>
+      <label><input type="radio" name="q3" value="1"> это личное оскорбление</label>
+      <label><input type="radio" name="q3" value="3"> ставлю на 7, просыпаюсь в 11</label>
+    </div>
+
+    <div class="question">
+      <h3>4. Где ты чаще всего зависаешь в 3 часа ночи?</h3>
+      <label><input type="radio" name="q4" value="1"> тикток / ютуб / твиттер без остановки</label>
+      <label><input type="radio" name="q4" value="3"> играешь / смотришь аниме / читаешь мангу</label>
+      <label><input type="radio" name="q4" value="2"> сидишь в чатике с друзьями</label>
+      <label><input type="radio" name="q4" value="4"> уже 10 часов как спишь</label>
+    </div>
+<div class="question">
+      <h3>5. Твоё идеальное время для творчества / работы над проектом</h3>
+      <label><input type="radio" name="q5" value="3"> глубокая ночь, тишина, только я и плейлист</label>
+      <label><input type="radio" name="q5" value="4"> утро, свежая голова</label>
+      <label><input type="radio" name="q5" value="2"> день, когда все вокруг тоже чем-то заняты</label>
+      <label><input type="radio" name="q5" value="1"> когда дедлайн уже вчера</label>
+    </div>
+
+    <div class="question">
+      <h3>6. Что ты ешь/пьёшь в 4 утра?</h3>
+      <label><input type="radio" name="q6" value="1"> дошик / лапшу / чипсы</label>
+      <label><input type="radio" name="q6" value="3"> энергетик / кола / кофе</label>
+      <label><input type="radio" name="q6" value="2"> йогурт или фрукты (я странный)</label>
+      <label><input type="radio" name="q6" value="4"> сплю, ничего не ем</label>
+    </div>
+
+    <!-- Остальные вопросы делаем покороче -->
+
+    <div class="question">
+      <h3>7. Самый страшный звук утром</h3>
+      <label><input type="radio" name="q7" value="1"> мама кричит «вставай!»</label>
+      <label><input type="radio" name="q7" value="4"> будильник на 6:30</label>
+      <label><input type="radio" name="q7" value="2"> тишина (значит проспал)</label>
+      <label><input type="radio" name="q7" value="3"> пылесос соседей в 8 утра</label>
+    </div>
+
+    <div class="question">
+      <h3>8. Твоё настроение в 18:00</h3>
+      <label><input type="radio" name="q8" value="2"> норм, день прошёл</label>
+      <label><input type="radio" name="q8" value="3"> только начинаю жить</label>
+      <label><input type="radio" name="q8" value="4"> уже устал</label>
+      <label><input type="radio" name="q8" value="1"> ещё даже не проснулся по-настоящему</label>
+    </div>
+
+    <div class="question">
+      <h3>9. Когда ты пишешь самые безумные сообщения?</h3>
+      <label><input type="radio" name="q9" value="1"> 2–5 утра</label>
+      <label><input type="radio" name="q9" value="3"> после 23:00</label>
+      <label><input type="radio" name="q9" value="2"> днём, когда скучно</label>
+      <label><input type="radio" name="q9" value="4"> почти никогда, я адекватный</label>
+    </div>
+
+    <div class="question">
+      <h3>10. Как быстро ты засыпаешь?</h3>
+      <label><input type="radio" name="q10" value="4"> 5–15 минут и вырубон</label>
+      <label><input type="radio" name="q10" value="2"> 30–60 минут</label>
+      <label><input type="radio" name="q10" value="3"> 1–3 часа прокрастинации</label>
+      <label><input type="radio" name="q10" value="1"> могу до 6 утра бодрствовать</label>
+    </div>
+
+    <div class="question">
+      <h3>11–15. Быстрые (по 1 баллу за каждый «да» в ночном стиле)</h3>
+      <label><input type="checkbox" name="bonus" value="1"> Ты хотя бы раз ел пельмени в 4 утра</label>
+      <label><input type="checkbox" name="bonus" value="1"> У тебя есть плейлист «3 am vibes»</label>
+      <label><input type="checkbox" name="bonus" value="1"> Ты пишешь «ой всё, сплю» в 5:20</label>
+      <label><input type="checkbox" name="bonus" value="1"> Солнце для тебя — это атмосферное освещение для фото</label>
+      <label><input type="checkbox" name="bonus" value="1"> Ты считаешь, что жизнь начинается после полуночи</label>
+    </div>
+
+    <button type="button" onclick="calculateVibe()">Узнать, кто я по вайбу</button>
+
+  </form>
+
+  <div id="result">
+    <div class="emoji-big" id="emoji"></div>
+    <div id="text"></div>
+  </div>
+</div>
+
+<script>
+function calculateVibe() {
+  let score = 0;
+
+  // радио вопросы 1–10
+  for (let i = 1; i <= 10; i++) {
+    const ans = document.querySelector(input[name="q${i}"]:checked);
+    if (ans) score += Number(ans.value);
+  }
+
+  // бонусные чекбоксы (ночь +1)
+  document.querySelectorAll('input[name="bonus"]:checked').forEach(el => {
+    score += Number(el.value);
+  });
+
+  let result = "";
+  let emoji = "";
+if (score <= 14) {
+    result = "Ты — УТРЕННИЙ ЖАВОРОНОК ☀️🌸";
+    emoji = "🌅🐥";
+  } else if (score <= 22) {
+    result = "Дневной вайб — классика дня 🌞📱";
+    emoji = "🏙️😎";
+  } else if (score <= 30) {
+    result = "Сумеречный псих 🌆🖤";
+    emoji = "🌆🖤";
+  } else {
+    result = "ТЫ — НОЧНОЙ ДЕМОН 3:00 AM 🖤🌙👁️‍🗨️";
+    emoji = "🌑😈";
+  }
+
+  document.getElementById("emoji").innerText = emoji;
+  document.getElementById("text").innerText = result + \n\nТвой итоговый счёт: ${score} (чем больше — тем ночнее);
+  document.getElementById("result").style.display = "block";
+
+  window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" });
+}
+</script>
+
+</body>
+</html>
